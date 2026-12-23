@@ -102,3 +102,7 @@ npm run check
 `npm run check` type-checks, runs the unit tests, validates the plugin and runs the mod tests. The README screenshots are rendered from `docs/demo/*.html` with headless Chrome and use made-up accounts and sessions.
 
 MIT licensed.
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://buymeacoffee.com/dreamiurg) or [sponsor me on GitHub](https://github.com/sponsors/dreamiurg).
